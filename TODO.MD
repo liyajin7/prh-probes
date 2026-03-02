@@ -1,0 +1,4 @@
+- Understand probes in chat
+- Understand experiment in chat
+- Read through spec + code blocks simultaneously
+- Debug and interpret as needed
